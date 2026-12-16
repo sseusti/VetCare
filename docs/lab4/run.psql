@@ -1,0 +1,12 @@
+\set ON_ERROR_STOP on
+\encoding UTF8
+\pset pager off
+
+BEGIN;
+\ir 01_schema.sql
+\ir ../lab3/02_seed.sql
+\ir 02_last_flight.sql
+\ir 03_pilot_grade.sql
+\ir 04_flight_hours.sql
+\ir 05_flight_view.sql
+COMMIT;
